@@ -7,6 +7,7 @@ See [`PlayFab Copilot Plugin - POC.md`](./PlayFab%20Copilot%20Plugin%20-%20POC.m
 ## Requirements
 
 - **Unity** 2022.3 LTS or newer (the version this project was built with — open with the same or compatible version).
+- **Windows** target (this POC has only been validated on Windows; the macOS / iOS Party SDK native binaries are intentionally excluded from the repo to keep it lean — re-import the PlayFab Party SDK package if you need to build for an Apple platform).
 - A **PlayFab title** with the following enabled in Game Manager:
   - **Title Settings → API Features → Allow client to post player statistics** = ON.
   - A **Statistic** named `highScore` with **Aggregation = Maximum**.

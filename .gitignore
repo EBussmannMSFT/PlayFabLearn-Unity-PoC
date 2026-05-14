@@ -62,3 +62,9 @@ out/
 # the Party SDK package separately.
 Assets/PlayFabPartySDK/Source/DLLs/Apple/macOS/*.dSYM/
 Assets/PlayFabPartySDK/Source/DLLs/Apple/macOS/*.dSYM.meta
+
+# ─── Apple platform Party SDK binaries (POC is Windows-only) ────────
+# Drop ~70 MB of macOS / iOS / iOS-Simulator native binaries. Cloners
+# targeting Apple platforms can re-import the PlayFab Party SDK package.
+Assets/PlayFabPartySDK/Source/DLLs/Apple/
+Assets/PlayFabPartySDK/Source/DLLs/Apple.meta
